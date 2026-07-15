@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Bella Vista Restaurant for bookings, event planning, private hire, or generic inquiries. We are located in the heart of Downtown.">
+    <title>Contact Us | Bella Vista Restaurant</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header sticky" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link active" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- Contact Banner Header --- -->
+    <section class="contact-banner" id="contact-banner">
+        <div class="container">
+            <div class="reveal reveal-zoom">
+                <span class="section-subtitle">Get In Touch</span>
+                <h1 class="hero-title">Contact <span>Bella Vista</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Contact Section --- -->
+    <section class="contact-section section-padding" id="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Contact Info Panel (Left) -->
+                <div class="contact-info-panel reveal reveal-left">
+                    <span class="section-subtitle">Inquiries</span>
+                    <h2 class="section-title text-left">Connect With Us</h2>
+                    
+                    <!-- Address Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Our Location</h3>
+                            <p>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</p>
+                        </div>
+                    </div>
+
+                    <!-- Phone Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone Number</h3>
+                            <p>+1 (555) 872-9104 (Reservations)<br>+1 (555) 872-9105 (Management)</p>
+                        </div>
+                    </div>
+
+                    <!-- Email Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email Addresses</h3>
+                            <p>reservations@bellavista.com<br>events@bellavista.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Socials Connect -->
+                    <div class="contact-socials-wrapper">
+                        <h3 class="contact-socials-title">Follow Our Story</h3>
+                        <div class="contact-social-icons">
+                            <a href="#" class="contact-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="contact-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="contact-social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="contact-social-btn" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Panel (Right) -->
+                <div class="contact-form-container reveal reveal-right">
+                    <span class="section-subtitle">Send A Message</span>
+                    <h2 class="section-title text-left">General Message Form</h2>
+                    
+                    <form class="reservation-form" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name">Full Name *</label>
+                            <input type="text" class="form-control" id="contact-name" placeholder="John Doe" required>
+                            <span class="error-msg" id="error-contact-name">Please enter your name.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address *</label>
+                            <input type="email" class="form-control" id="contact-email" placeholder="johndoe@example.com" required>
+                            <span class="error-msg" id="error-contact-email">Please enter a valid email address.</span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="contact-subject">Subject *</label>
+                            <input type="text" class="form-control" id="contact-subject" placeholder="E.g., Catering inquiry, Private dining request" required>
+                            <span class="error-msg" id="error-contact-subject">Please enter a message subject.</span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="contact-message">Message *</label>
+                            <textarea class="form-control" id="contact-message" placeholder="Please write details of your request here..." required></textarea>
+                            <span class="error-msg" id="error-contact-message">Please write your message details.</span>
+                        </div>
+
+                        <div class="reservation-submit" style="text-align: left;">
+                            <button type="submit" class="btn btn-gold" id="btn-submit-contact">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Dark Overlay Embedded Google Maps -->
+            <div class="map-container reveal reveal-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617540209673!2d-73.98785312347209!3d40.74844047138927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script Link --- -->
+    <script src="js/script.js"></script>
+    <script>
+        // Simple client validation script for the contact form
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('contact-name');
+                    const email = document.getElementById('contact-email');
+                    const subject = document.getElementById('contact-subject');
+                    const message = document.getElementById('contact-message');
+                    
+                    let isValid = true;
+                    
+                    // Name validation
+                    if (!name.value.trim()) {
+                        name.parentElement.classList.add('invalid');
+                        isValid = false;
+                    } else {
+                        name.parentElement.classList.remove('invalid');
+                    }
+                    
+                    // Email validation
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email.value.trim())) {
+                        email.parentElement.classList.add('invalid');
+                        isValid = false;
+                    } else {
+                        email.parentElement.classList.remove('invalid');
+                    }
+                    
+                    // Subject validation
+                    if (!subject.value.trim()) {
+                        subject.parentElement.classList.add('invalid');
+                        isValid = false;
+                    } else {
+                        subject.parentElement.classList.remove('invalid');
+                    }
+                    
+                    // Message validation
+                    if (!message.value.trim()) {
+                        message.parentElement.classList.add('invalid');
+                        isValid = false;
+                    } else {
+                        message.parentElement.classList.remove('invalid');
+                    }
+                    
+                    if (isValid) {
+                        alert('Thank you for contacting Bella Vista! Your message has been sent to our management team.');
+                        form.reset();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

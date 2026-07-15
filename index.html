@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Bella Vista Restaurant - Experience modern luxury dining, crafted by master chefs in a stunning atmosphere. Book your table today.">
+    <meta name="keywords" content="luxury restaurant, fine dining, Bella Vista, book table online, Italian food, gourmet steak, seafood">
+    <title>Bella Vista | Luxury Dining & Culinary Artistry</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link active" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- Hero Section --- -->
+    <section class="hero" id="hero">
+        <div class="hero-content reveal reveal-up">
+            <span class="hero-subtitle">Welcome to Bella Vista</span>
+            <h1 class="hero-title">Culinary Artistry <br>Meets <span>Timeless Elegance</span></h1>
+            <p class="hero-tagline">Indulge in a premium gastronomic journey curated by our Michelin-starred chefs using only the finest organic ingredients.</p>
+            <div class="hero-buttons">
+                <a href="reservation.html" class="btn btn-gold" id="hero-btn-book">Book A Table</a>
+                <a href="menu.html" class="btn btn-outline" id="hero-btn-menu">Explore Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- About Preview Section --- -->
+    <section class="about-preview section-padding" id="about-preview">
+        <div class="container">
+            <div class="about-preview-grid">
+                <div class="about-preview-text reveal reveal-left">
+                    <span class="section-subtitle">Our Heritage</span>
+                    <h2 class="section-title text-left">A Story of Passion & Gastronomy</h2>
+                    <p>Founded in 2011, Bella Vista was born from a simple vision: to elevate classic culinary traditions through modern innovation. Located in the heart of the city, we present an environment that reflects refined sophistication, visual poetry, and culinary perfection.</p>
+                    <p>Our kitchen is directed by Executive Chef Marco Vance, who believes that every dish should tell a story, evoke an emotion, and celebrate the rich complexity of local harvest and pristine oceans.</p>
+                    
+                    <div class="about-preview-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Master Chefs</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">12+</span>
+                            <span class="stat-label">Culinary Awards</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.9</span>
+                            <span class="stat-label">Guest Rating</span>
+                        </div>
+                    </div>
+                    
+                    <a href="about.html" class="btn btn-outline" style="margin-top: 40px;" id="about-read-more">Read Our Story</a>
+                </div>
+                
+                <div class="about-preview-images reveal reveal-right">
+                    <div class="about-preview-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Beautiful upscale dining table setup">
+                    </div>
+                    <div class="about-preview-img-wrapper about-img-offset">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Plated luxury appetizer by Chef">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Featured Dishes Section --- -->
+    <section class="featured section-padding" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Chef's Recommendations</span>
+                <h2 class="section-title">Featured Culinary Creations</h2>
+            </div>
+            
+            <div class="featured-grid">
+                <!-- Dish 1 -->
+                <div class="dish-card reveal reveal-up delay-100">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Tender Ribeye Steak Florentine">
+                        <div class="dish-badge">Signature</div>
+                        <button class="dish-fav-btn" aria-label="Add to Favorites" data-dish-id="feat-1">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Ribeye Steak Florentine</h3>
+                            <span class="dish-price">$48.00</span>
+                        </div>
+                        <p class="dish-desc">45-day dry-aged USDA prime ribeye steak grilled over cherrywood embers, finished with flaky sea salt and infused rosemary compound butter.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <span>(124 Reviews)</span>
+                            </div>
+                            <a href="menu.html" class="dish-order-link">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="dish-card reveal reveal-up delay-200">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407edd1a22c2?auto=format&fit=crop&w=500&q=80" alt="Gourmet Woodfired Truffle Pizza">
+                        <div class="dish-badge">Premium</div>
+                        <button class="dish-fav-btn" aria-label="Add to Favorites" data-dish-id="feat-2">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Truffle & Burrata Pizza</h3>
+                            <span class="dish-price">$34.00</span>
+                        </div>
+                        <p class="dish-desc">Artisanal sourdough crust topped with wild chanterelle mushrooms, creamy burrata cheese, baby arugula, and shaved Umbrian black truffles.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(98 Reviews)</span>
+                            </div>
+                            <a href="menu.html" class="dish-order-link">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="dish-card reveal reveal-up delay-300">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=500&q=80" alt="Pan-seared Chilean Seabass">
+                        <div class="dish-badge">Seasonal</div>
+                        <button class="dish-fav-btn" aria-label="Add to Favorites" data-dish-id="feat-3">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Pan-Seared Seabass</h3>
+                            <span class="dish-price">$42.00</span>
+                        </div>
+                        <p class="dish-desc">Sustainably-sourced Chilean seabass served over saffron-infused risotto, braised baby fennel, and a delicate citrus lemongrass reduction.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <span>(85 Reviews)</span>
+                            </div>
+                            <a href="menu.html" class="dish-order-link">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="menu.html" class="btn btn-gold" id="btn-view-all-menu">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Testimonials Section --- -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Guest Reviews</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <button class="testimonial-nav-btn testimonial-prev" id="testimonial-prev" aria-label="Previous Review">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                
+                <div class="testimonial-wrapper" id="testimonial-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                        <p class="testimonial-text">"An absolute masterpiece of a restaurant. The Ribeye Florentine was easily the best steak I've ever had. The service was impeccable, and the dark, golden ambient theme felt unbelievably premium and romantic."</p>
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Avatar of Arthur Pendelton" class="testimonial-avatar">
+                        <h4 class="testimonial-name">Arthur Pendelton</h4>
+                        <span class="testimonial-role">Culinary Connoisseur</span>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                        <p class="testimonial-text">"Bella Vista strikes the perfect balance between high-end luxurious gastronomy and warmth. Every dish was plated like high art, and the wine pairings suggested by the sommelier were spot on."</p>
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Avatar of Sophia Lorenzi" class="testimonial-avatar">
+                        <h4 class="testimonial-name">Sophia Lorenzi</h4>
+                        <span class="testimonial-role">Food Blogger & Critic</span>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                        <p class="testimonial-text">"We hosted our anniversary here and were blown away. The staff went above and beyond, gifting us complementary Champagne. The Truffle Pizza is a must-try. We will be regular visitors!"</p>
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Avatar of David K." class="testimonial-avatar">
+                        <h4 class="testimonial-name">David K.</h4>
+                        <span class="testimonial-role">Local Guide</span>
+                    </div>
+                </div>
+                
+                <button class="testimonial-nav-btn testimonial-next" id="testimonial-next" aria-label="Next Review">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                
+                <div class="testimonial-dots" id="testimonial-dots">
+                    <!-- Dots generated dynamically via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- FAQ Accordion Section --- -->
+    <section class="faq section-padding" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item reveal reveal-up delay-100">
+                    <div class="faq-header">
+                        <h3 class="faq-question">What is your reservation and cancellation policy?</h3>
+                        <div class="faq-icon-wrapper">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Reservations can be made online up to 3 months in advance. We require a 24-hour notice for cancellations or modifications. For groups larger than 6 people, please contact our events management desk directly.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item reveal reveal-up delay-200">
+                    <div class="faq-header">
+                        <h3 class="faq-question">Is there a specific dress code at Bella Vista?</h3>
+                        <div class="faq-icon-wrapper">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            We encourage a smart casual or formal dress code. We kindly ask our guests to avoid sportswear, beachwear, and flip-flops to maintain our elegant dining atmosphere.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-header-spacer"></div>
+
+                <!-- FAQ Item 3 (Actual) -->
+                <div class="faq-item reveal reveal-up delay-300">
+                    <div class="faq-header">
+                        <h3 class="faq-question">Do you offer vegan, vegetarian, and gluten-free options?</h3>
+                        <div class="faq-icon-wrapper">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Yes, our menu has fully integrated vegan and gluten-free items, denoted by specific markers. Our chefs are happy to accommodate food allergies or dietary restrictions; please specify these in the notes when booking your reservation.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item reveal reveal-up delay-400">
+                    <div class="faq-header">
+                        <h3 class="faq-question">Do you offer valet parking or private events?</h3>
+                        <div class="faq-icon-wrapper">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            We offer complimentary valet parking for all dining guests. Additionally, we have a private banquet hall and a secluded chef's table area suitable for corporate events, anniversaries, and weddings of up to 80 guests.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script Link --- -->
+    <script src="js/script.js"></script>
+</body>
+</html>

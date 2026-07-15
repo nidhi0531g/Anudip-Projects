@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Bella Vista Restaurant - Responsive Stylesheet
+   Author: Expert UI/UX Designer & Full-Stack Developer
+   ========================================================================== */
+
+/* --- Tablet Viewports (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    .section-padding {
+        padding: 80px 0;
+    }
+    
+    .about-preview-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .about-preview-text {
+        padding-right: 0;
+    }
+    
+    .chefs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    
+    .gallery-grid {
+        column-count: 3;
+    }
+    
+    .reservation-container {
+        padding: 40px;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* --- Mobile Viewports (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .section-header {
+        margin-bottom: 40px;
+    }
+    
+    /* Responsive Navigation Menu Overlay */
+    .nav-toggle {
+        display: block;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--primary-bg);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        transition: var(--transition-smooth);
+        z-index: 1000;
+        box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+    }
+    
+    .nav-menu.active {
+        right: 0;
+    }
+    
+    .nav-link {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+    }
+    
+    .nav-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    
+    /* Hamburger Line Transitions to 'X' */
+    .nav-toggle.active .hamburger-line:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background-color: var(--accent-gold);
+    }
+    
+    .nav-toggle.active .hamburger-line:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .nav-toggle.active .hamburger-line:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+        background-color: var(--accent-gold);
+    }
+    
+    /* Hero Changes */
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.9rem;
+        letter-spacing: 3px;
+    }
+    
+    .hero-tagline {
+        font-size: 0.95rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+    
+    /* About Elements */
+    .about-preview-stats {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .about-preview-images {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .about-img-offset {
+        margin-top: 0;
+    }
+    
+    /* Featured Grid */
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Gallery Grid */
+    .gallery-grid {
+        column-count: 2;
+        column-gap: 15px;
+    }
+    
+    .gallery-item {
+        margin-bottom: 15px;
+    }
+    
+    .lightbox-prev,
+    .lightbox-next {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+    
+    .lightbox-prev {
+        left: -50px;
+    }
+    
+    .lightbox-next {
+        right: -50px;
+    }
+    
+    /* Reservation Forms */
+    .reservation-container {
+        padding: 25px 20px;
+    }
+    
+    .reservation-form {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* Contact Details */
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+    
+    .map-container {
+        height: 300px;
+        margin-top: 50px;
+    }
+    
+    /* Footer elements */
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 0 40px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .testimonial-slide {
+        padding: 0 15px;
+    }
+    
+    .testimonial-text {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+}
+
+/* --- Small Mobile Viewports (max-width: 480px) --- */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 20px;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .chefs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-grid {
+        column-count: 1;
+    }
+    
+    .lightbox-prev,
+    .lightbox-next {
+        display: none; /* Hide navigation buttons on touch sliders */
+    }
+    
+    .lightbox-img {
+        max-width: 95%;
+    }
+    
+    .lightbox-close {
+        top: -35px;
+        right: 10px;
+        font-size: 1.5rem;
+    }
+}

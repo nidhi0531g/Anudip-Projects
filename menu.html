@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the exquisite menu at Bella Vista. From dry-aged Wagyu burgers and woodfired truffle pizzas to pan-seared seabass and signature cocktails.">
+    <title>Menu | Bella Vista Restaurant</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header sticky" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link active" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- Menu Banner Header --- -->
+    <section class="menu-header-banner" id="menu-banner">
+        <div class="container">
+            <div class="reveal reveal-zoom">
+                <span class="section-subtitle">Exquisite Taste</span>
+                <h1 class="hero-title">The Masterpiece <span>Menu</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Menu Section --- -->
+    <section class="menu-section section-padding" id="menu-section">
+        <div class="container">
+            
+            <!-- Category Filtering Controls -->
+            <div class="menu-filter-container reveal reveal-up">
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">All Dishes</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="soups">Soups</button>
+                    <button class="filter-btn" data-filter="mains">Main Course</button>
+                    <button class="filter-btn" data-filter="pizza">Pizza</button>
+                    <button class="filter-btn" data-filter="pasta">Pasta</button>
+                    <button class="filter-btn" data-filter="burgers">Burgers</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+            </div>
+
+            <!-- Menu Grid items -->
+            <div class="menu-grid">
+                
+                <!-- Starters 1 -->
+                <div class="dish-card reveal reveal-up starters" data-category="starters">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1532636875304-0c8fe119ff91?auto=format&fit=crop&w=500&q=80" alt="Pan-Seared U10 Scallops">
+                        <button class="dish-fav-btn" data-dish-id="starters-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Pan-Seared Scallops</h3>
+                            <span class="dish-price">$22.00</span>
+                        </div>
+                        <p class="dish-desc">Jumbo Hokkaido scallops, caramelized cauliflower purée, crispy prosciutto crumbs, and split herb-infused oil.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(54)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Starters 2 -->
+                <div class="dish-card reveal reveal-up starters" data-category="starters">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Wagyu Beef Carpaccio">
+                        <button class="dish-fav-btn" data-dish-id="starters-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Beef Carpaccio</h3>
+                            <span class="dish-price">$24.00</span>
+                        </div>
+                        <p class="dish-desc">Paper-thin raw Wagyu beef, white truffle oil, shaved Parmigiano-Reggiano, caper berries, and fresh microgreens.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(41)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soups 1 -->
+                <div class="dish-card reveal reveal-up soups" data-category="soups">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1547592165-e1d17fed6005?auto=format&fit=crop&w=500&q=80" alt="Lobster Bisque Soup">
+                        <button class="dish-fav-btn" data-dish-id="soups-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Classic Lobster Bisque</h3>
+                            <span class="dish-price">$20.00</span>
+                        </div>
+                        <p class="dish-desc">Rich and velvety cognac-infused lobster broth, loaded with chunks of butter-poached Maine lobster and chive oil.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(63)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soups 2 -->
+                <div class="dish-card reveal reveal-up soups" data-category="soups">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?auto=format&fit=crop&w=500&q=80" alt="Roasted Heirloom Tomato Basil Soup">
+                        <button class="dish-fav-btn" data-dish-id="soups-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Tomato Basil Soup</h3>
+                            <span class="dish-price">$16.00</span>
+                        </div>
+                        <p class="dish-desc">Fire-roasted heirloom tomatoes, fresh sweet basil, garlic confit, finished with a heavy drizzle of aged balsamic.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(28)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 1 -->
+                <div class="dish-card reveal reveal-up mains" data-category="mains">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Signature Steak Florentine">
+                        <button class="dish-fav-btn" data-dish-id="mains-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Ribeye Steak Florentine</h3>
+                            <span class="dish-price">$48.00</span>
+                        </div>
+                        <p class="dish-desc">45-day dry-aged USDA prime ribeye steak grilled over cherrywood embers, finished with flaky sea salt and rosemary butter.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(124)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 2 -->
+                <div class="dish-card reveal reveal-up mains" data-category="mains">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=500&q=80" alt="Pan-Seared Seabass">
+                        <button class="dish-fav-btn" data-dish-id="mains-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Pan-Seared Seabass</h3>
+                            <span class="dish-price">$42.00</span>
+                        </div>
+                        <p class="dish-desc">Sustainably-sourced Chilean seabass served over saffron-infused risotto, braised baby fennel, and citrus lemongrass reduction.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(85)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 3 -->
+                <div class="dish-card reveal reveal-up mains" data-category="mains">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=500&q=80" alt="Herb Crusted Rack of Lamb">
+                        <button class="dish-fav-btn" data-dish-id="mains-3"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Herb Crust Rack of Lamb</h3>
+                            <span class="dish-price">$46.00</span>
+                        </div>
+                        <p class="dish-desc">New Zealand lamb chops coated with Dijon mustard and fresh herbs, served alongside roasted fingerling potatoes and mint jus.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(92)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza 1 -->
+                <div class="dish-card reveal reveal-up pizza" data-category="pizza">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407edd1a22c2?auto=format&fit=crop&w=500&q=80" alt="Truffle & Burrata Pizza">
+                        <button class="dish-fav-btn" data-dish-id="pizza-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Truffle & Burrata Pizza</h3>
+                            <span class="dish-price">$34.00</span>
+                        </div>
+                        <p class="dish-desc">Artisanal sourdough crust topped with wild chanterelle mushrooms, creamy burrata cheese, baby arugula, and shaved Umbrian black truffles.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(98)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza 2 -->
+                <div class="dish-card reveal reveal-up pizza" data-category="pizza">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Prosciutto Fig Woodfired Pizza">
+                        <button class="dish-fav-btn" data-dish-id="pizza-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Prosciutto Fig Pizza</h3>
+                            <span class="dish-price">$32.00</span>
+                        </div>
+                        <p class="dish-desc">Woodfired crust layered with fig jam, salty prosciutto di Parma, crumbled gorgonzola, and organic local honey drizzle.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(74)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta 1 -->
+                <div class="dish-card reveal reveal-up pasta" data-category="pasta">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=500&q=80" alt="Wild Mushroom Pappardelle">
+                        <button class="dish-fav-btn" data-dish-id="pasta-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Mushroom Pappardelle</h3>
+                            <span class="dish-price">$28.00</span>
+                        </div>
+                        <p class="dish-desc">Wide flat pasta ribbons tossed in a rich, velvety ragù of wild forest mushrooms, fresh thyme, and shaved pecorino cheese.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(82)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta 2 -->
+                <div class="dish-card reveal reveal-up pasta" data-category="pasta">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=500&q=80" alt="Seafood Squid Ink Fettuccine">
+                        <button class="dish-fav-btn" data-dish-id="pasta-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Squid Ink Fettuccine</h3>
+                            <span class="dish-price">$36.00</span>
+                        </div>
+                        <p class="dish-desc">Housemade black squid ink pasta sautéed with gulf shrimp, calamari, mussels, garlic, white wine, and cherry tomatoes.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(67)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burgers 1 -->
+                <div class="dish-card reveal reveal-up burgers" data-category="burgers">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Dry-Aged Wagyu Truffle Burger">
+                        <button class="dish-fav-btn" data-dish-id="burgers-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Dry-Aged Wagyu Burger</h3>
+                            <span class="dish-price">$29.00</span>
+                        </div>
+                        <p class="dish-desc">8oz dry-aged A5 Wagyu beef patty, fontina cheese, black truffle aioli, caramelized onions, served in a toasted brioche bun.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(156)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burgers 2 -->
+                <div class="dish-card reveal reveal-up burgers" data-category="burgers">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=500&q=80" alt="Crispy Truffle Chicken Burger">
+                        <button class="dish-fav-btn" data-dish-id="burgers-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Crispy Truffle Chicken</h3>
+                            <span class="dish-price">$26.00</span>
+                        </div>
+                        <p class="dish-desc">Buttermilk fried chicken breast, truffle-infused slaw, heirloom tomato slices, and key-lime chili mayonnaise.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(78)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts 1 -->
+                <div class="dish-card reveal reveal-up desserts" data-category="desserts">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=500&q=80" alt="Classic Espresso Tiramisu">
+                        <button class="dish-fav-btn" data-dish-id="desserts-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Espresso Tiramisu</h3>
+                            <span class="dish-price">$15.00</span>
+                        </div>
+                        <p class="dish-desc">Layers of espresso-soaked ladyfingers, whipped mascarpone cream, and dusted with high-quality dark Valrhona cocoa powder.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(112)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts 2 -->
+                <div class="dish-card reveal reveal-up desserts" data-category="desserts">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1516685018646-549198525c1b?auto=format&fit=crop&w=500&q=80" alt="Madagascar Vanilla Creme Brulee">
+                        <button class="dish-fav-btn" data-dish-id="desserts-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Vanilla Crème Brûlée</h3>
+                            <span class="dish-price">$14.00</span>
+                        </div>
+                        <p class="dish-desc">Rich baked custard infused with real Madagascar vanilla beans, topped with a brittle layer of caramelized turbinado sugar.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(94)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks 1 -->
+                <div class="dish-card reveal reveal-up drinks" data-category="drinks">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=500&q=80" alt="Smoked Rosemary Old Fashioned">
+                        <button class="dish-fav-btn" data-dish-id="drinks-1"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Rosemary Old Fashioned</h3>
+                            <span class="dish-price">$18.00</span>
+                        </div>
+                        <p class="dish-desc">Premium rye bourbon whiskey, Angostura bitters, and simple syrup, smoked tableside with toasted rosemary sprigs.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span>(88)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks 2 -->
+                <div class="dish-card reveal reveal-up drinks" data-category="drinks">
+                    <div class="dish-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80" alt="Golden Flake Champagne Cocktail">
+                        <button class="dish-fav-btn" data-dish-id="drinks-2"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h3 class="dish-title">Gold Flake Champagne</h3>
+                            <span class="dish-price">$22.00</span>
+                        </div>
+                        <p class="dish-desc">Veuve Clicquot Champagne mixed with wild hibiscus extract, elderflower liqueur, and sparkling 24k edible gold flakes.</p>
+                        <div class="dish-footer">
+                            <div class="dish-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                <span>(59)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script Link --- -->
+    <script src="js/script.js"></script>
+</body>
+</html>

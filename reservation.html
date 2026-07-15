@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure your dining experience at Bella Vista. Use our online reservation system to book a table for romantic evenings, corporate meetings, or group events.">
+    <title>Book a Table | Bella Vista Restaurant</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header sticky" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link active" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- Reservation Banner Header --- -->
+    <section class="reservation-banner" id="reservation-banner">
+        <div class="container">
+            <div class="reveal reveal-zoom">
+                <span class="section-subtitle">Online Booking</span>
+                <h1 class="hero-title">Reserve A <span>Table</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Reservation Section --- -->
+    <section class="reservation-section section-padding" id="reservation-section">
+        <div class="container">
+            <div class="reservation-container reveal reveal-up">
+                
+                <!-- Main Form (Hidden after successful submit) -->
+                <form class="reservation-form" id="booking-form" novalidate>
+                    <div class="form-group">
+                        <label for="book-name">Full Name *</label>
+                        <input type="text" class="form-control" id="book-name" placeholder="John Doe">
+                        <span class="error-msg" id="error-name">Please enter your full name (minimum 3 characters).</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-email">Email Address *</label>
+                        <input type="email" class="form-control" id="book-email" placeholder="johndoe@example.com">
+                        <span class="error-msg" id="error-email">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-phone">Phone Number *</label>
+                        <input type="tel" class="form-control" id="book-phone" placeholder="+1 (555) 000-0000">
+                        <span class="error-msg" id="error-phone">Please enter a valid phone number (minimum 7 digits).</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-guests">Number of Guests *</label>
+                        <select class="form-control" id="book-guests">
+                            <option value="" disabled selected>Select Guest Count</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="large">7+ (Private Event Request)</option>
+                        </select>
+                        <span class="error-msg" id="error-guests">Please select your guest count.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-date">Reservation Date *</label>
+                        <input type="date" class="form-control" id="book-date">
+                        <span class="error-msg" id="error-date">Please select a future reservation date.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-time">Preferred Time *</label>
+                        <select class="form-control" id="book-time">
+                            <option value="" disabled selected>Select Dining Time</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="17:30">5:30 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="18:30">6:30 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="19:30">7:30 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="20:30">8:30 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                            <option value="21:30">9:30 PM</option>
+                            <option value="22:00">10:00 PM</option>
+                        </select>
+                        <span class="error-msg" id="error-time">Please select a preferred dining time.</span>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="book-requests">Special Dietary or Seating Requests</label>
+                        <textarea class="form-control" id="book-requests" placeholder="E.g., Window seating, wheel-chair accessibility, nut allergies, gluten-free accommodations, etc."></textarea>
+                    </div>
+
+                    <div class="reservation-submit">
+                        <button type="submit" class="btn btn-gold" id="btn-submit-booking">Book Table Now</button>
+                    </div>
+                </form>
+
+                <!-- Success Confirmation Card (Toggled via JS) -->
+                <div class="reservation-success-card" id="booking-success">
+                    <div class="success-icon scale-up">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h2 class="success-title">Reservation Confirmed</h2>
+                    <p class="success-desc">Thank you, <strong id="conf-name">John Doe</strong>! Your booking has been secured at Bella Vista. We look forward to offering you an exceptional fine dining experience.</p>
+                    
+                    <!-- Glassmorphism details box -->
+                    <div style="background-color: var(--primary-bg); border: 1px solid var(--glass-border); padding: 25px; max-width: 500px; margin: 0 auto 30px; text-align: left;">
+                        <p style="margin-bottom: 10px;"><strong>Confirmation Code:</strong> <span id="conf-code" style="color: var(--accent-gold); font-family: var(--font-heading); font-weight: 700;">BV-4982</span></p>
+                        <p style="margin-bottom: 10px;"><strong>Date:</strong> <span id="conf-date">2026-07-20</span></p>
+                        <p style="margin-bottom: 10px;"><strong>Time:</strong> <span id="conf-time">7:00 PM</span></p>
+                        <p style="margin-bottom: 10px;"><strong>Guests:</strong> <span id="conf-guests">2 People</span></p>
+                        <p style="margin-bottom: 0;"><strong>Dietary/Special Notes:</strong> <span id="conf-notes" style="font-style: italic; color: var(--text-muted);">None</span></p>
+                    </div>
+
+                    <button class="btn btn-gold" id="btn-book-another">Book Another Table</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script and Reservation Validations Script Link --- -->
+    <script src="js/script.js"></script>
+    <script src="js/reservation.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the luxury interiors, master kitchen action, signature dishes, and hand-crafted drinks of Bella Vista in our visual gallery.">
+    <title>Gallery | Bella Vista Restaurant</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header sticky" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link active" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- Gallery Banner Header --- -->
+    <section class="menu-header-banner" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;" id="gallery-banner">
+        <div class="container">
+            <div class="reveal reveal-zoom">
+                <span class="section-subtitle">Visual Experience</span>
+                <h1 class="hero-title">Bella Vista <span>Gallery</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Masonry Gallery Grid Section --- -->
+    <section class="gallery-section section-padding" id="gallery-section">
+        <div class="container">
+            
+            <div class="gallery-grid">
+                <!-- Item 1 (Dish) -->
+                <div class="gallery-item reveal reveal-up delay-100" data-index="0" data-src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" data-caption="Ribeye Steak Florentine" data-category="Signature Dishes">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Ribeye Steak Florentine">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Ribeye Steak Florentine</h3>
+                        <p>Signature Dishes</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 (Interior) -->
+                <div class="gallery-item reveal reveal-up delay-200" data-index="1" data-src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" data-caption="Main Dining Hall Accents" data-category="Restaurant Interiors">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=500&q=80" alt="Main Dining Hall Accents">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Main Dining Hall Accents</h3>
+                        <p>Restaurant Interiors</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 (Drink) -->
+                <div class="gallery-item reveal reveal-up delay-300" data-index="2" data-src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1200&q=80" data-caption="Golden Flake Champagne Cocktail" data-category="Cocktails & Drinks">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80" alt="Golden Flake Champagne Cocktail">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Golden Flake Champagne Cocktail</h3>
+                        <p>Cocktails & Drinks</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Kitchen) -->
+                <div class="gallery-item reveal reveal-up delay-400" data-index="3" data-src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80" data-caption="Executive Chef Marco Plating Appetizer" data-category="Kitchen & Chefs">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80" alt="Executive Chef Marco Plating Appetizer">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Executive Chef Marco Plating</h3>
+                        <p>Kitchen & Chefs</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 (Dish) -->
+                <div class="gallery-item reveal reveal-up" data-index="4" data-src="https://images.unsplash.com/photo-1594007654729-407edd1a22c2?auto=format&fit=crop&w=1200&q=80" data-caption="Woodfired Truffle & Burrata Pizza" data-category="Signature Dishes">
+                    <img src="https://images.unsplash.com/photo-1594007654729-407edd1a22c2?auto=format&fit=crop&w=500&q=80" alt="Woodfired Truffle & Burrata Pizza">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Truffle & Burrata Pizza</h3>
+                        <p>Signature Dishes</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 (Interior) -->
+                <div class="gallery-item reveal reveal-up" data-index="5" data-src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=80" data-caption="Ambient Lounge & Cocktail Bar" data-category="Restaurant Interiors">
+                    <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=500&q=80" alt="Ambient Lounge & Cocktail Bar">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Ambient Lounge & Bar</h3>
+                        <p>Restaurant Interiors</p>
+                    </div>
+                </div>
+
+                <!-- Item 7 (Dish) -->
+                <div class="gallery-item reveal reveal-up" data-index="6" data-src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=1200&q=80" data-caption="Pan-Seared Chilean Seabass" data-category="Signature Dishes">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=500&q=80" alt="Pan-Seared Chilean Seabass">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Pan-Seared Seabass</h3>
+                        <p>Signature Dishes</p>
+                    </div>
+                </div>
+
+                <!-- Item 8 (Kitchen) -->
+                <div class="gallery-item reveal reveal-up" data-index="7" data-src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80" data-caption="Gourmet Dessert Flambé Action" data-category="Kitchen & Chefs">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=500&q=80" alt="Gourmet Dessert Flambé Action">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Gourmet Dessert Flambé</h3>
+                        <p>Kitchen & Chefs</p>
+                    </div>
+                </div>
+
+                <!-- Item 9 (Drink) -->
+                <div class="gallery-item reveal reveal-up" data-index="8" data-src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1200&q=80" data-caption="Smoked Rosemary Old Fashioned" data-category="Cocktails & Drinks">
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=500&q=80" alt="Smoked Rosemary Old Fashioned">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Rosemary Old Fashioned</h3>
+                        <p>Cocktails & Drinks</p>
+                    </div>
+                </div>
+
+                <!-- Item 10 (Interior) -->
+                <div class="gallery-item reveal reveal-up" data-index="9" data-src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&w=1200&q=80" data-caption="Secluded Chef's Wine Cellar Table" data-category="Restaurant Interiors">
+                    <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&w=500&q=80" alt="Secluded Chef's Wine Cellar Table">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <h3>Chef's Wine Cellar Table</h3>
+                        <p>Restaurant Interiors</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- --- Lightbox Modal View --- -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close"><i class="fa-solid fa-xmark"></i></span>
+        
+        <button class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous Image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img" id="lightbox-img">
+            <h3 class="lightbox-caption" id="lightbox-caption">Image Caption</h3>
+            <span class="lightbox-category" id="lightbox-category">Category</span>
+        </div>
+        
+        <button class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next Image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script and Gallery Zoom Script Link --- -->
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

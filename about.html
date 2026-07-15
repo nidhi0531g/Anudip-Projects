@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the heritage, culinary philosophy, and master chef team of Bella Vista. Discover our commitment to fine dining and Michelin-starred excellence.">
+    <title>About Us | Bella Vista Restaurant</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Timeline styling specific to about.html */
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background: linear-gradient(180deg, transparent, var(--accent-gold), transparent);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1px;
+        }
+        
+        .timeline-container {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            right: -8px;
+            background-color: var(--primary-bg);
+            border: 3px solid var(--accent-gold);
+            top: 20px;
+            border-radius: 50%;
+            z-index: 1;
+            transition: var(--transition-smooth);
+        }
+        
+        .left-timeline {
+            left: 0;
+        }
+        
+        .right-timeline {
+            left: 50%;
+        }
+        
+        .right-timeline::after {
+            left: -8px;
+        }
+        
+        .timeline-content {
+            padding: 25px 30px;
+            background-color: var(--secondary-bg);
+            position: relative;
+            border-radius: 0;
+            border: 1px solid rgba(212, 175, 55, 0.05);
+            transition: var(--transition-smooth);
+        }
+        
+        .timeline-content:hover {
+            border-color: var(--glass-border);
+            box-shadow: var(--glass-shadow);
+        }
+        
+        .timeline-container:hover::after {
+            background-color: var(--accent-gold);
+            box-shadow: 0 0 10px var(--accent-gold);
+        }
+        
+        .timeline-year {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .timeline-title {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        
+        .timeline-desc {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-container {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-container::after {
+                left: 23px;
+                right: auto;
+            }
+            .left-timeline, .right-timeline {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- Loading Screen Preloader --- -->
+    <div id="preloader">
+        <div class="spinner"></div>
+        <div class="preloader-logo">Bella Vista</div>
+    </div>
+
+    <!-- --- Navigation Bar Header --- -->
+    <header class="header sticky" id="header">
+        <div class="container">
+            <nav class="nav-container">
+                <a href="index.html" class="logo" id="nav-logo">
+                    <span class="logo-main">Bella <span>Vista</span></span>
+                    <span class="logo-sub">Fine Dining Est. 2011</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="link-home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" id="link-menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link active" id="link-about">About Us</a></li>
+                    <li><a href="gallery.html" class="nav-link" id="link-gallery">Gallery</a></li>
+                    <li><a href="reservation.html" class="nav-link" id="link-reservation">Reservation</a></li>
+                    <li><a href="contact.html" class="nav-link" id="link-contact">Contact</a></li>
+                    <li class="nav-btn"><a href="reservation.html" class="btn btn-gold" id="btn-nav-book">Book A Table</a></li>
+                </ul>
+                
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- --- About Banner Header --- -->
+    <section class="menu-header-banner" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;" id="about-banner">
+        <div class="container">
+            <div class="reveal reveal-zoom">
+                <span class="section-subtitle">Our History</span>
+                <h1 class="hero-title">Culinary Heritage & <span>Values</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Story Detail Section --- -->
+    <section class="story-section section-padding" id="story-section">
+        <div class="container">
+            <div class="about-preview-grid">
+                <div class="about-preview-images reveal reveal-left">
+                    <div class="about-preview-img-wrapper" style="grid-column: 1 / -1;">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80" style="height: 450px;" alt="Chef team preparing culinary dishes in a professional kitchen">
+                    </div>
+                </div>
+                
+                <div class="about-preview-text reveal reveal-right">
+                    <span class="section-subtitle">Since 2011</span>
+                    <h2 class="section-title text-left">Redefining Upscale Gastronomy</h2>
+                    <p>Bella Vista was created under a commitment to restore the poetry in modern cooking. We believe eating should be a holistic sensory experience—a dialogue between local farmers, seasonal climates, visual design, and gourmet techniques.</p>
+                    <p>Over the years, we have cultivated relations with direct, sustainable suppliers, providing our tables with pristine local seafood, aged organic meats, and fresh handpicked herbs. We take immense pride in our heritage, honoring traditional foundations while continuously pushing boundaries in flavor profiles and presentation formats.</p>
+                    <p>Whether you join us for a romantic anniversary, a critical business banquet, or our weekend Chef's Tasting Counter, we invite you to sit back, savor, and let us orchestrate a memorable evening.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Master Chefs Section --- -->
+    <section class="chefs section-padding" id="chefs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">The Culinary Visionaries</span>
+                <h2 class="section-title">Our Master Chef Team</h2>
+            </div>
+            
+            <div class="chefs-grid">
+                <!-- Chef 1 -->
+                <div class="chef-card reveal reveal-up delay-100">
+                    <div class="chef-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=500&q=80" alt="Executive Chef Marco Vance">
+                        <div class="chef-socials">
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">Marco Vance</h3>
+                        <span class="chef-role">Executive / Head Chef</span>
+                    </div>
+                </div>
+
+                <!-- Chef 2 -->
+                <div class="chef-card reveal reveal-up delay-200">
+                    <div class="chef-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80" alt="Pastry Chef Clara Dupont">
+                        <div class="chef-socials">
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">Clara Dupont</h3>
+                        <span class="chef-role">Master Pastry Chef</span>
+                    </div>
+                </div>
+
+                <!-- Chef 3 -->
+                <div class="chef-card reveal reveal-up delay-300">
+                    <div class="chef-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=500&q=80" alt="Sommelier Antonio Rossi">
+                        <div class="chef-socials">
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="chef-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <h3 class="chef-name">Antonio Rossi</h3>
+                        <span class="chef-role">Head Sommelier</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Timeline / Awards Section --- -->
+    <section class="timeline-section section-padding" style="background-color: var(--secondary-bg);" id="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Journey</span>
+                <h2 class="section-title">Milestones & Accolades</h2>
+            </div>
+            
+            <div class="timeline">
+                <!-- Timeline item 1 -->
+                <div class="timeline-container left-timeline reveal reveal-left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2011</span>
+                        <h3 class="timeline-title">The Foundation</h3>
+                        <p class="timeline-desc">Bella Vista doors opened for the very first time. We launched with a humble team of 8 staff members, dedicated to serving local rustic Italian dishes.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline item 2 -->
+                <div class="timeline-container right-timeline reveal reveal-right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2015</span>
+                        <h3 class="timeline-title">Best Interior & Ambience Award</h3>
+                        <p class="timeline-desc">We completed our glassmorphism-inspired dark design renovation, earning the city's prestigious Architecture & Fine Dining Space accolade.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline item 3 -->
+                <div class="timeline-container left-timeline reveal reveal-left">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2018</span>
+                        <h3 class="timeline-title">Our First Michelin Star</h3>
+                        <p class="timeline-desc">Awarded our first Michelin Star. This marked a monumental step in our commitment to gastronomic consistency and menu development.</p>
+                    </div>
+                </div>
+                
+                <!-- Timeline item 4 -->
+                <div class="timeline-container right-timeline reveal reveal-right">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3 class="timeline-title">Global Gastronomy Gold Medal</h3>
+                        <p class="timeline-desc">Voted as top 50 global dining spaces by international critics, celebrating Chef Marco Vance's contribution to zero-waste fine dining practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Footer Section --- -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column footer-about">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-main">Bella <span>Vista</span></span>
+                            <span class="logo-sub">Fine Dining</span>
+                        </a>
+                    </div>
+                    <p>Experience the ultimate culinary standards where visual aesthetics, flawless hospitality, and master cooking techniques combine to write unforgettable memories.</p>
+                </div>
+                
+                <div class="footer-column footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>128 Luxury Boulevard, Suite A, Downtown City, DC 10023</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 872-9104</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>reservations@bellavista.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Mon - Sun: 5:00 PM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our exclusive newsletter to receive private chef recipes, seasonal updates, and priority table notifications.</p>
+                    <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your Email Address" required>
+                        <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span>Bella Vista Restaurant</span>. All Rights Reserved. Designed with Luxury Aesthetics.</p>
+                </div>
+                <div class="footer-social-icons">
+                    <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer-social-link" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Scroll To Top Button --- -->
+    <a href="#" id="scroll-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <!-- --- Global Script Link --- -->
+    <script src="js/script.js"></script>
+</body>
+</html>

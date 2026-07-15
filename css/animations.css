@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Bella Vista Restaurant - Animations Stylesheet
+   Author: Expert UI/UX Designer & Full-Stack Developer
+   ========================================================================== */
+
+/* --- Page Transition / Reveal Classes --- */
+.reveal {
+    position: relative;
+    opacity: 0;
+    transition: all 1s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.reveal.reveal-active {
+    opacity: 1;
+}
+
+/* Slide Up & Fade In */
+.reveal-up {
+    transform: translateY(40px);
+}
+
+.reveal-up.reveal-active {
+    transform: translateY(0);
+}
+
+/* Slide Left & Fade In */
+.reveal-left {
+    transform: translateX(-40px);
+}
+
+.reveal-left.reveal-active {
+    transform: translateX(0);
+}
+
+/* Slide Right & Fade In */
+.reveal-right {
+    transform: translateX(40px);
+}
+
+.reveal-right.reveal-active {
+    transform: translateX(0);
+}
+
+/* Zoom In & Fade In */
+.reveal-zoom {
+    transform: scale(0.9);
+}
+
+.reveal-zoom.reveal-active {
+    transform: scale(1);
+}
+
+/* --- Delay Utilities for Sequence Entry --- */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+.delay-600 { transition-delay: 600ms; }
+
+/* --- Special Keyframe Animations --- */
+
+/* Favorite Heart Heartbeat Pulse */
+@keyframes heartBeat {
+    0% { transform: scale(1); }
+    14% { transform: scale(1.12); }
+    28% { transform: scale(1); }
+    42% { transform: scale(1.12); }
+    70% { transform: scale(1); }
+}
+
+.heartbeat {
+    animation: heartBeat 0.8s ease-in-out;
+}
+
+/* Success Scale-up for Reservation Checkmark */
+@keyframes scaleUp {
+    0% { transform: scale(0); opacity: 0; }
+    80% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.scale-up {
+    animation: scaleUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Golden Glow Pulse for Buttons and Badges */
+@keyframes goldPulse {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+.gold-pulse-animation {
+    animation: goldPulse 2s infinite;
+}
+
+/* Gentle Floating for Hero Images/Elements */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.float-animation {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Subtle Zoom & Pan for Hero Background */
+@keyframes panHero {
+    0% { background-size: 100% auto; }
+    50% { background-size: 108% auto; }
+    100% { background-size: 100% auto; }
+}
+
+/* Loader Spin Effect */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Text Shimmer Effect for Accent Headings */
+@keyframes shimmer {
+    0% { background-position: -200px 0; }
+    100% { background-position: 200px 0; }
+}
+
+.shimmer-text {
+    background: linear-gradient(90deg, #A8862C, #D4AF37, #FFF5D0, #D4AF37, #A8862C);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 4s linear infinite;
+}
